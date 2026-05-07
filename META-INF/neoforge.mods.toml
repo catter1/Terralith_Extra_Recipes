@@ -5,7 +5,7 @@ issueTrackerURL="https://github.com/catter1/Terralith_Extra_Recipes/issues"
 
 [[mods]]
     modId="terralith_extra_recipes"
-    version="1.0"
+    version="1.1"
     displayName="Terralith: Extra Recipes"
     displayURL="https://github.com/catter1/Terralith_Extra_Recipes"
     logoFile="pack.png"

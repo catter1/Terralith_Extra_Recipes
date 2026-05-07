@@ -1,8 +1,8 @@
-Manifest-Version: 1.0
+Manifest-Version: 1.1
 Specification-Title: terralith_extra_recipes
 Specification-Vendor: catter1
-Specification-Version: 1.0
+Specification-Version: 1.1
 Implementation-Title: terralith_extra_recipes
-Implementation-Version: 1.0
+Implementation-Version: 1.1
 Implementation-Vendor: catter1
-Implementation-Timestamp: 2026-03-13T21:21:21+0200
+Implementation-Timestamp: 2026-05-07T14:19:47+0200
